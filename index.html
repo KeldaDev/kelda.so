@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelda: coming soon</title>
+<meta name="description" content="Kelda is web and app analytics that shows which marketing brings in revenue. Coming soon.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101014" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kelda.so/">
+<meta property="og:title" content="Kelda">
+<meta property="og:description" content="See which marketing channels bring paying customers, not just visitors.">
+<meta property="og:image" content="https://kelda.so/kelda-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root {
+  --bg: #FFFFFF;
+  --ink: #141418;
+  --muted: #5B5B66;
+  --arm: #2456D3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101014;
+    --ink: #FFFFFF;
+    --muted: #A1A1AD;
+    --arm: #70A1FF;
+  }
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding: 24px;
+}
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.logo { display: block; width: clamp(140px, 40vw, 200px); height: auto; margin-bottom: clamp(40px, 8vh, 64px); }
+.ink { fill: var(--ink); }
+.arm { fill: var(--arm); }
+h1 {
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+  margin: 0 0 20px;
+  text-wrap: balance;
+}
+h1 span { color: var(--arm); }
+p { font-size: clamp(1.0625rem, 2.6vw, 1.25rem); line-height: 1.55; color: var(--muted); margin: 0; max-width: 34em; text-wrap: pretty; }
+.soon {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.soon::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--arm); }
+footer { width: 100%; max-width: 640px; margin: 0 auto; padding-top: 24px; font-size: 0.875rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 214.79 44.74" role="img" aria-label="Kelda" class="logo"><path class="ink" d="M10 54V21L18 10H23V54Z"/><path class="arm" d="M28 32 44 10H57L41 32Z"/><path class="ink" d="M28 32H41L57 54H44Z"/><path class="ink" d="M75 54V10H84.3V34.42L96.63 20.78H107.78L94.89 34.48L108.15 54H97.99L88.88 39.75L84.3 44.64V54ZM122.47 54.74Q117.39 54.74 113.64 52.57Q109.89 50.41 107.81 46.53Q105.74 42.66 105.74 37.39Q105.74 32.19 107.78 28.28Q109.83 24.38 113.58 22.21Q117.33 20.04 122.41 20.04Q127.37 20.04 131.02 22.21Q134.68 24.38 136.69 28.41Q138.71 32.43 138.71 38.01V39.87H115.34Q115.53 43.84 117.48 45.76Q119.43 47.68 122.66 47.68Q127.49 47.68 128.85 43.65L138.21 44.21Q136.85 49.17 132.66 51.95Q128.48 54.74 122.47 54.74ZM115.34 34.17H129.16Q128.98 30.51 127.15 28.72Q125.32 26.92 122.41 26.92Q119.5 26.92 117.61 28.81Q115.72 30.7 115.34 34.17ZM150.3 54Q146.21 54 143.91 51.99Q141.62 49.97 141.62 45.32V10H150.92V44.33Q150.92 45.82 151.6 46.44Q152.28 47.06 153.58 47.06H155.81V54ZM169.14 54.74Q164.92 54.74 161.85 52.64Q158.79 50.53 157.14 46.63Q155.5 42.72 155.5 37.39Q155.5 32.06 157.17 28.19Q158.85 24.32 161.92 22.18Q164.98 20.04 169.14 20.04Q172.67 20.04 175.24 21.5Q177.81 22.95 179.11 25.49V10H188.41V54H179.55L179.36 49.1Q177.94 51.77 175.24 53.26Q172.54 54.74 169.14 54.74ZM172.17 47.62Q175.52 47.62 177.32 45.01Q179.11 42.41 179.11 37.39Q179.11 32.31 177.32 29.74Q175.52 27.17 172.17 27.17Q168.89 27.17 166.97 29.89Q165.05 32.62 165.05 37.39Q165.05 42.04 167 44.83Q168.95 47.62 172.17 47.62ZM202.72 54.74Q197.52 54.74 194.3 52.36Q191.07 49.97 191.07 45.7Q191.07 41.3 193.83 38.91Q196.59 36.52 201.98 35.41L212.7 33.3Q212.7 26.79 207.06 26.79Q201.92 26.79 200.99 31.57L191.63 31.13Q192.56 25.68 196.56 22.86Q200.55 20.04 207.06 20.04Q214.5 20.04 218.25 23.6Q222 27.17 222 33.92V45.26Q222 46.69 222.46 47.15Q222.93 47.62 223.86 47.62H224.79V54Q224.35 54.12 223.39 54.25Q222.43 54.37 221.5 54.37Q218.96 54.37 216.95 53.29Q214.93 52.2 214.31 49.23L214.19 48.92Q212.95 51.58 209.97 53.16Q207 54.74 202.72 54.74ZM204.95 48.36Q208.43 48.36 210.56 46.32Q212.7 44.27 212.7 40.74V39.13L205.14 40.74Q200.62 41.61 200.62 44.83Q200.62 48.36 204.95 48.36Z"/></svg>
+
+<h1>See which marketing brings in <span>revenue</span>.</h1>
+<p>Kelda is web and app analytics that traces every sale back to the channel, campaign and page that won it. Privacy-friendly, and connected to Stripe, Shopify and more.</p>
+<div class="soon">Coming soon</div>
+</main>
+<footer>&copy; 2026 Kelda</footer>
+</body>
+</html>
