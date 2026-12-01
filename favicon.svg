@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.5 6 52 52"><style>.b{fill:#141418}.a{fill:#2456D3}@media (prefers-color-scheme:dark){.b{fill:#FFFFFF}.a{fill:#70A1FF}}</style><path class="b" d="M10 54V21L18 10H23V54Z"/><path class="a" d="M28 32 44 10H57L41 32Z"/><path class="b" d="M28 32H41L57 54H44Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Kelda's mark, from the brand file's Favicon / Light and Dark scheme symbols. -->
+  <style>
+    .back { fill: #9dbeff; }
+    .front { fill: #2456d3; }
+    .meeting { fill: #16348a; }
+    @media (prefers-color-scheme: dark) {
+      .back { fill: #2456d3; }
+      .front { fill: #70a1ff; }
+      .meeting { fill: #ffffff; }
+    }
+  </style>
+  <g transform="translate(4.475 11.85)">
+    <path class="back" d="M7.32309 5.1217C8.66659 1.70723 11.1734 0 14.8434 0H38.24C41.9101 0 43.0734 1.70723 41.7299 5.1217L34.9468 22.4037C33.6033 25.8182 31.0965 27.5254 27.4265 27.5254H4.02987C0.35981 27.5254 -0.803467 25.8182 0.540035 22.4037L7.32309 5.1217Z"/>
+    <path class="front" d="M20.1027 17.9014C21.4462 14.4869 23.953 12.7797 27.6231 12.7797H51.0197C54.6898 12.7797 55.853 14.4869 54.5095 17.9014L47.7265 35.1834C46.383 38.5979 43.8762 40.3051 40.2061 40.3051H16.8095C13.1395 40.3051 11.9762 38.5979 13.3197 35.1834L20.1027 17.9014Z"/>
+    <path class="meeting" d="M20.1027 17.9014C21.4462 14.4869 23.953 12.7797 27.6231 12.7797H38.7217L34.9468 22.4037C33.6033 25.8182 31.0965 27.5254 27.4265 27.5254H16.3278L20.1027 17.9014Z"/>
+  </g>
+</svg>
